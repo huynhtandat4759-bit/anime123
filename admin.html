@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+if (localStorage.getItem("currentUser") !== "admin") location.href="login.html";
+</script>
+
+<h2>ADMIN PANEL</h2>
+
+<input id="targetUser" placeholder="Tên người chơi">
+<input id="amount" type="number" placeholder="Số điểm">
+<br><br>
+<button onclick="congDiem()">Cộng điểm</button>
+<button onclick="truDiem()">Trừ điểm</button>
+
+<script src="script.js"></script>
+</body>
+</html>
